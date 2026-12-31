@@ -72,7 +72,7 @@ public class UniversalModMenuCookBook : CookBook
 
         allDefs.Add(new NodeDef(this, "menu.notify(string, string, float, NotifType, Sprite)",
             inputs: () => new[] { new Pin("Exec"), new Pin("Title", typeof(string)), new Pin("Message", typeof(string)), new Pin("PopupLength", typeof(float))
-                    , new Pin("Type", typeof(NotificationType)), new Pin("CustomIcon", typeof(Sprite))},
+                    , new Pin("Type", typeof(pleaseexception.NotificationType)), new Pin("CustomIcon", typeof(Sprite))},
             outputs: () => new[] { new Pin("Done") },
             bookTag: "notify"));
         allDefs.Add(new NodeDef(this, "menu.addMainPage(Color)",
