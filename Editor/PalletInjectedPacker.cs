@@ -18,10 +18,9 @@ static class PalletInjectedPacker
 
         AddInjected(settings, pallet);
     }
-    const string grpname = "universalmodmenu";
     private static AddressableAssetGroup GetGroup(AddressableAssetSettings settings, Pallet pallet)
     {
-        var group = settings.FindGroup("umm");
+        var group = settings.FindGroup("universalmodmenu");
         if (group != null)
             return group;
 
@@ -49,7 +48,7 @@ static class PalletInjectedPacker
 
             group ??= GetGroup(settings, pallet);
             var added = settings.CreateOrMoveEntry(guid, group);
-            added.address = "universalmenu/" + (split[0] == "onload" ? $"onload_{guid}" : split[0]);
+            added.address = $"bundles/{split[0]}_{guid}";
         }
 
         if (group != null)
