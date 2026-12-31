@@ -38,7 +38,7 @@ this is where you assign your `ModMenuSetup` prefab.
 ### Misc  `can be called from anywhere`
 
 - **menu.notify(Title, Message, PopupLength, Type, CustomIcon)**: shows a message box
-
+<br>
 ### Pages  `can only be called inside ModMenu`
 
 - **menu.addMainPage(Color)**: adds your mod's main page
@@ -47,7 +47,7 @@ this is where you assign your `ModMenuSetup` prefab.
 - **menu.addMainPage(Color, Name override)**: adds your mod's main page with a custom name
 - **menu.addPage(Color, Name)**: adds an unlinked page
 - **menu.addPageLink(Page, Color, Name, Page to open)**: adds a button that opens another page
-
+<br>
 ### Elements  `can only be called inside ModMenu`
 
 - **menu.addTitle(Page, Color, Title)**: adds a title to a page
@@ -61,7 +61,7 @@ this is where you assign your `ModMenuSetup` prefab.
 - **menu.addFunction(Page, Color, Name)**: adds a button to a page
 - **menu.addCustomElement(Page, Element)**: adds any gameobject to a page
   - >Instantiates the provided Gameobject, sets the local rotation to 0 0 0
-
+<br>
 ### Getting variable values/Callbacks  `can be called from anywhere`
 
 - **menu.addCallback(Pallet, VarName, ImmediateInvoke)**: makes your logic run when a variable/button is changed/pressed
