@@ -7,7 +7,7 @@ SDK for a BONELAB mod that recreates [BoneLib](https://github.com/yowchap/BoneLi
 - Menu system similar to bonelib's
 - Spawning prefabs on scene start
 - Message boxes for the player
-- Mod page variables persist between game sessions
+- Mod page variable values persist between game sessions
 
 ## How to install
 The Menu system and Message box manager are accesible via a custom [Noodled Events](https://github.com/holadivinus/Noodled-Events) cookbook.
