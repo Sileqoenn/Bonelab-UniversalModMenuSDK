@@ -52,6 +52,7 @@ public static class PersistentArgumentPropertySetChainCalling
         return arg;
     }
 }
+namespace pleaseexception {
 // stole this from https://github.com/yowchap/BoneLib/blob/main/BoneLib/BoneLib/Notifications.cs
 public enum NotificationType
 {
@@ -60,6 +61,7 @@ public enum NotificationType
     Error = 2,
     Success = 3,
     CustomIcon = 4
+}
 }
 
 public class UniversalModMenuCookBook : CookBook
