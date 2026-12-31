@@ -1,3 +1,4 @@
+﻿#if UNITY_EDITOR
 using SLZ.Marrow.Warehouse;
 using System;
 using System.Collections.Generic;
@@ -130,3 +131,4 @@ static class PalletFieldInjector
         EditorGUILayout.EndVertical();
     }
 }
+#endif
