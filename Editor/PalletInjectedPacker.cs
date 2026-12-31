@@ -24,7 +24,7 @@ static class PalletInjectedPacker
         if (group != null)
             return group;
 
-        group = settings.CreateGroup(grpname, false, false, false, AddressablesManager.PackedPalletGroupTemplate.SchemaObjects);
+        group = settings.CreateGroup("universalmodmenu", false, false, false, AddressablesManager.PackedPalletGroupTemplate.SchemaObjects);
         AddressablesManager.GroupGuidField.SetValue(group, AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(group)));
 
         var schema = group.GetSchema<BundledAssetGroupSchema>();
