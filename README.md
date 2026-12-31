@@ -11,7 +11,7 @@ SDK for a BONELAB mod that recreates [BoneLib](https://github.com/yowchap/BoneLi
 
 ## How to install
 The Menu system and Message box manager are accesible via a custom [Noodled Events](https://github.com/holadivinus/Noodled-Events) cookbook.
-Add this to your project using git to get the cookbook
+Add this to your project via git in the package manager to get the cookbook
 
 
 
