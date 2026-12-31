@@ -15,7 +15,7 @@ Add this to your project using git to get the cookbook
 
 
 
- !IMPORTANT!  When publishing a mod made with this, add [Universal Mod Menu](https://github.com/holadivinus/Noodled-Events) as a dependency.
+ !IMPORTANT!  When publishing a mod made with this, add [Universal Mod Menu](https://mod.io/g/bonelab/m/universal-mod-menu#description) as a dependency.
 
 ## How to make a menu
 1. Create an empty Gameobject (for example named `ModMenuSetup`), add the UltEventHolder component.
