@@ -68,4 +68,4 @@ this is where you assign your `ModMenuSetup` prefab.
 - **menu.addCallback(Pallet, VarName, ImmediateInvoke)**: makes your logic run when a variable/button is changed/pressed
   - > The only way to get a variable's value (this is so mods dont spam call anything and dont tank the performance)
   - >ImmediateInvoke's intended purpose is for events that only exist to get a variable's value, if true will invoke your event as soon as the callback is added
-## EXAMPLES:
+## EXAMPLES
