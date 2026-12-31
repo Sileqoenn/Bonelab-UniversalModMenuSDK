@@ -1,7 +1,7 @@
 {
-    "name": "com.sileqoenn.UniversalModMenuSDK",
+    "name": "com.sileqoenn.Bonelab-UniversalModMenuSDK",
     "version": "1.0.1",
-    "displayName": "UniversalModMenuSDK",
+    "displayName": "Bonelab-UniversalModMenuSDK",
     "description": "NoodledEvents and pallet extension for UniversalModMenu",
     "unity": "2021.3",
   "author": {
