@@ -1,3 +1,4 @@
+﻿#if UNITY_EDITOR
 using System.Text.RegularExpressions;
 using SLZ.Marrow.Warehouse;
 using SLZ.MarrowEditor;
@@ -20,7 +21,7 @@ static class PalletInjectedPacker
     const string grpname = "universalmodmenu";
     private static AddressableAssetGroup GetGroup(AddressableAssetSettings settings, Pallet pallet)
     {
-        var group = settings.FindGroup(grpname);
+        var group = settings.FindGroup("umm");
         if (group != null)
             return group;
 
@@ -55,3 +56,4 @@ static class PalletInjectedPacker
             EditorUtility.SetDirty(group);
     }
 }
+#endif
