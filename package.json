@@ -1,12 +1,12 @@
 {
-    "name": "com.sileqoenn.Bonelab-UniversalModMenuSDK",
-    "version": "1.0.1",
-    "displayName": "Bonelab-UniversalModMenuSDK",
-    "description": "NoodledEvents and pallet extension for UniversalModMenu",
-    "unity": "2021.3",
+  "name": "com.sileqoenn.bonelab-universalmodmenusdk",
+  "version": "1.0.2",
+  "displayName": "Bonelab-UniversalModMenuSDK",
+  "description": "NoodledEvents and pallet extension for UniversalModMenu",
+  "unity": "2021.3",
   "author": {
     "name": "sileqoenn",
     "email": "sileqoenn@gmail.com",
-    "url": "https://github.com/Sileqoenn/LabLibSDK"
+    "url": "https://github.com/Sileqoenn/Bonelab-UniversalModMenuSDK"
   }
 }
