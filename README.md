@@ -21,7 +21,7 @@ Add this to your project using git to get the cookbook
 1. Create an empty Gameobject (for example named `ModMenuSetup`), add the UltEventHolder component.
 2. Then with NoodledEvents and the new nodes make your menu.
 3. Make a prefab out of that Gameobject.
-4. Assign the prefab to the new Pallet field `ModMenu`<br><br><br>
+4. Assign the prefab to the new Pallet field `ModMenu`<br><br>
 (Node/new Pallet field documentation and examples are below)
 ## New Pallet fields
 
