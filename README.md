@@ -56,7 +56,7 @@ this is where you assign your `ModMenuSetup` prefab.
 - **menu.addBool(Page, Color, Name, Default)**: adds a Boolean variable to a page
 - **menu.addInt(Page, Color, Name, Default, Minimal, Maximal, Increment)**: adds an Integer variable to a page
 - **menu.addFloat(Page, Color, Name, Default, Minimal, Maximal, Increment)**: adds a Float variable to a page
-- **menu.addEnum(Page, Color, Name, Default, Values)`: adds an Enum variable to a page
+- **menu.addEnum(Page, Color, Name, Default, Values)**: adds an Enum variable to a page
   - >Values must be in this format: `"EnumVal1", "EnumVal2", "YouGetThePoint!!"`, must have more than 1 state to work 
 - **menu.addFunction(Page, Color, Name)**: adds a button to a page
 - **menu.addCustomElement(Page, Element)**: adds any gameobject to a page
