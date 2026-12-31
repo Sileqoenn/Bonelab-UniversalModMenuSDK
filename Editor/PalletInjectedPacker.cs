@@ -49,7 +49,7 @@ static class PalletInjectedPacker
 
             group ??= GetGroup(settings, pallet);
             var added = settings.CreateOrMoveEntry(guid, group);
-            added.address = $"{grpname}/{split[0]}";
+            added.address = "universalmenu/" + (split[0] == "onload" ? $"onload_{guid}" : split[0]);
         }
 
         if (group != null)
