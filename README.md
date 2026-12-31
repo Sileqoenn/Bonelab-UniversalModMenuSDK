@@ -69,3 +69,4 @@ this is where you assign your `ModMenuSetup` prefab.
   - > The only way to get a variable's value (this is so mods dont spam call anything and dont tank the performance)
   - >ImmediateInvoke's intended purpose is for events that only exist to get a variable's value, if true will invoke your event as soon as the callback is added
 ## EXAMPLES
+![Example 1](desc/example.png)
